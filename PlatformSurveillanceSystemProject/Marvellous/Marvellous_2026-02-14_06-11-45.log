@@ -1,0 +1,3176 @@
+--------------------------------------------------
+---- Marvellous Platform Surveillance System -----
+Log created at : Sat Feb 14 06:11:45 2026
+System Name:EviLxshaLL
+Total Running Process:313
+--------------------------------------------------
+
+
+        ================ SUMMARY REPORT ================
+
+        Total Running Processes : 313
+
+        Top CPU Usage Process :
+        Name : System Idle Process
+        PID  : 0
+        CPU  : 1107.90 %
+
+        Top Memory Usage Process :
+        Name : Code.exe
+        PID  : 11628
+        RSS  : 494.89 MB
+
+        Top Thread Count Process :
+        Name : explorer.exe
+        Threads : 486
+
+        Top Open File Process :
+        Name : Copilot.exe
+        Open Files : 185
+
+        ================================================
+        PID : 0
+Name : System Idle Process
+Username : NT AUTHORITY\SYSTEM
+Status : running
+Start time : 1970-01-01_05-30-00
+CPU % : 1107.90
+Memory(RSS): 0.01 MB
+Total thread : 36
+Open Files Count 0
+--------------------------------------------------
+PID : 4
+Name : System
+Username : NT AUTHORITY\SYSTEM
+Status : running
+Start time : 1970-01-01_05-30-00
+CPU % : 1.00
+Memory(RSS): 0.88 MB
+Total thread : 370
+Open Files Count 0
+--------------------------------------------------
+PID : 188
+Name : 
+Username : None
+Status : stopped
+Start time : 2026-02-01_19-42-33
+CPU % : 0.00
+Memory(RSS): 41.07 MB
+Total thread : 0
+Open Files Count 0
+--------------------------------------------------
+PID : 200
+Name : PSAgent.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-36
+CPU % : 0.00
+Memory(RSS): 0.00 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 232
+Name : Registry
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-33
+CPU % : 0.00
+Memory(RSS): 24.39 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 772
+Name : smss.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-35
+CPU % : 0.00
+Memory(RSS): 0.00 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 1108
+Name : csrss.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-42
+CPU % : 0.00
+Memory(RSS): 1.24 MB
+Total thread : 19
+Open Files Count 0
+--------------------------------------------------
+PID : 1244
+Name : wininit.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-47
+CPU % : 0.00
+Memory(RSS): 0.48 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 1256
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 0.67 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 1384
+Name : services.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-47
+CPU % : 0.00
+Memory(RSS): 5.95 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 1424
+Name : LsaIso.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-47
+CPU % : 0.00
+Memory(RSS): 0.02 MB
+Total thread : 1
+Open Files Count 0
+--------------------------------------------------
+PID : 1436
+Name : lsass.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-47
+CPU % : 0.00
+Memory(RSS): 14.34 MB
+Total thread : 11
+Open Files Count 0
+--------------------------------------------------
+PID : 1480
+Name : RuntimeBroker.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-09_00-24-48
+CPU % : 0.00
+Memory(RSS): 1.29 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 1524
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 18.13 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 1584
+Name : taskhostw.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-11_19-07-34
+CPU % : 0.00
+Memory(RSS): 3.06 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 1588
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 29.46 MB
+Total thread : 13
+Open Files Count 0
+--------------------------------------------------
+PID : 1632
+Name : fontdrvhost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 0.02 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 1668
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 18.83 MB
+Total thread : 9
+Open Files Count 0
+--------------------------------------------------
+PID : 1712
+Name : nvcontainer.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-28
+CPU % : 0.00
+Memory(RSS): 4.41 MB
+Total thread : 17
+Open Files Count 10
+--------------------------------------------------
+PID : 1780
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 10.36 MB
+Total thread : 8
+Open Files Count 0
+--------------------------------------------------
+PID : 1788
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 3.59 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 1864
+Name : Code.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_00-55-36
+CPU % : 0.00
+Memory(RSS): 19.77 MB
+Total thread : 24
+Open Files Count 7
+--------------------------------------------------
+PID : 1956
+Name : conhost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-30
+CPU % : 0.00
+Memory(RSS): 0.02 MB
+Total thread : 2
+Open Files Count 1
+--------------------------------------------------
+PID : 2004
+Name : oracle.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 31.06 MB
+Total thread : 23
+Open Files Count 0
+--------------------------------------------------
+PID : 2008
+Name : TNSLSNR.EXE
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 1.35 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 2044
+Name : Notepad.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_05-23-55
+CPU % : 0.00
+Memory(RSS): 0.67 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 2100
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 1.45 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 2124
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 1.41 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 2132
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 5.16 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 2220
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 8.96 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 2228
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 1.02 MB
+Total thread : 9
+Open Files Count 0
+--------------------------------------------------
+PID : 2256
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 3.36 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 2320
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 2.68 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 2364
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 1.26 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 2436
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 5.94 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 2452
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-48
+CPU % : 0.00
+Memory(RSS): 10.76 MB
+Total thread : 13
+Open Files Count 0
+--------------------------------------------------
+PID : 2516
+Name : msedgewebview2.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-35
+CPU % : 0.00
+Memory(RSS): 0.52 MB
+Total thread : 25
+Open Files Count 37
+--------------------------------------------------
+PID : 2700
+Name : NVDisplay.Container.exe
+Username : None
+Status : running
+Start time : 2026-02-08_17-43-51
+CPU % : 0.00
+Memory(RSS): 4.78 MB
+Total thread : 30
+Open Files Count 0
+--------------------------------------------------
+PID : 2740
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 0.60
+Memory(RSS): 4.96 MB
+Total thread : 10
+Open Files Count 0
+--------------------------------------------------
+PID : 2772
+Name : NVDisplay.Container.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 0.00
+Memory(RSS): 4.21 MB
+Total thread : 30
+Open Files Count 0
+--------------------------------------------------
+PID : 2888
+Name : amdfendrsr.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 0.00
+Memory(RSS): 0.04 MB
+Total thread : 20
+Open Files Count 0
+--------------------------------------------------
+PID : 2900
+Name : atiesrxx.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 0.00
+Memory(RSS): 0.11 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 2908
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 0.00
+Memory(RSS): 8.88 MB
+Total thread : 8
+Open Files Count 0
+--------------------------------------------------
+PID : 2964
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 0.00
+Memory(RSS): 0.75 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 3132
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 3.42 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 3148
+Name : MicUsage.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-53-29
+CPU % : 0.00
+Memory(RSS): 3.96 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 3160
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 0.00
+Memory(RSS): 1.29 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 3168
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 0.00
+Memory(RSS): 6.04 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 3176
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 0.00
+Memory(RSS): 0.93 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 3184
+Name : FileCoAuth.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_18-38-04
+CPU % : 0.00
+Memory(RSS): 17.49 MB
+Total thread : 7
+Open Files Count 8
+--------------------------------------------------
+PID : 3188
+Name : wsc_proxy.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 0.00
+Memory(RSS): 0.54 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 3256
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-20
+CPU % : 0.00
+Memory(RSS): 34.75 MB
+Total thread : 25
+Open Files Count 36
+--------------------------------------------------
+PID : 3280
+Name : svchost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-28
+CPU % : 0.00
+Memory(RSS): 6.99 MB
+Total thread : 5
+Open Files Count 7
+--------------------------------------------------
+PID : 3292
+Name : MemCompression
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 4.90
+Memory(RSS): 28.46 MB
+Total thread : 86
+Open Files Count 0
+--------------------------------------------------
+PID : 3356
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 0.00
+Memory(RSS): 0.49 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 3392
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 1.16 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 3428
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-49
+CPU % : 0.50
+Memory(RSS): 18.38 MB
+Total thread : 17
+Open Files Count 0
+--------------------------------------------------
+PID : 3528
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 1.11 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 3536
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 1.79 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 3548
+Name : OpenConsole.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-58-51
+CPU % : 0.00
+Memory(RSS): 0.24 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 3596
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 0.84 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 3628
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 2.65 MB
+Total thread : 9
+Open Files Count 0
+--------------------------------------------------
+PID : 3664
+Name : NVIDIA Web Helper.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-30
+CPU % : 0.00
+Memory(RSS): 4.68 MB
+Total thread : 92
+Open Files Count 10
+--------------------------------------------------
+PID : 3736
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 1.11 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 3948
+Name : PSSvc.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-43-13
+CPU % : 0.00
+Memory(RSS): 0.75 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 4140
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 3.90 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 4188
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 2.67 MB
+Total thread : 8
+Open Files Count 0
+--------------------------------------------------
+PID : 4232
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 0.89 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 4300
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-04_16-38-03
+CPU % : 0.00
+Memory(RSS): 1.12 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 4340
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 7.37 MB
+Total thread : 14
+Open Files Count 0
+--------------------------------------------------
+PID : 4376
+Name : mongod.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 1.70
+Memory(RSS): 23.73 MB
+Total thread : 44
+Open Files Count 0
+--------------------------------------------------
+PID : 4380
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 1.62 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 4400
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.00
+Memory(RSS): 6.41 MB
+Total thread : 17
+Open Files Count 0
+--------------------------------------------------
+PID : 4412
+Name : TextInputHost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-41
+CPU % : 0.00
+Memory(RSS): 19.46 MB
+Total thread : 25
+Open Files Count 9
+--------------------------------------------------
+PID : 4432
+Name : NortonSvc.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-50
+CPU % : 0.20
+Memory(RSS): 34.68 MB
+Total thread : 138
+Open Files Count 0
+--------------------------------------------------
+PID : 4516
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-57-25
+CPU % : 0.00
+Memory(RSS): 1.40 MB
+Total thread : 12
+Open Files Count 0
+--------------------------------------------------
+PID : 4572
+Name : OpenConsole.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-35-26
+CPU % : 0.00
+Memory(RSS): 0.67 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 4708
+Name : nllToolsSvc.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-51
+CPU % : 0.00
+Memory(RSS): 19.38 MB
+Total thread : 42
+Open Files Count 0
+--------------------------------------------------
+PID : 4804
+Name : spoolsv.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-51
+CPU % : 0.00
+Memory(RSS): 0.10 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 4904
+Name : SecurityHealthService.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-43-22
+CPU % : 0.00
+Memory(RSS): 1.56 MB
+Total thread : 9
+Open Files Count 0
+--------------------------------------------------
+PID : 4980
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-51
+CPU % : 0.00
+Memory(RSS): 1.29 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 5024
+Name : NortonUI.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-59-06
+CPU % : 0.00
+Memory(RSS): 6.90 MB
+Total thread : 18
+Open Files Count 0
+--------------------------------------------------
+PID : 5028
+Name : BlueStacksServices.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-48
+CPU % : 0.20
+Memory(RSS): 19.87 MB
+Total thread : 29
+Open Files Count 26
+--------------------------------------------------
+PID : 5108
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-52
+CPU % : 0.00
+Memory(RSS): 3.13 MB
+Total thread : 8
+Open Files Count 0
+--------------------------------------------------
+PID : 5124
+Name : WmiPrvSE.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-52
+CPU % : 0.00
+Memory(RSS): 4.52 MB
+Total thread : 9
+Open Files Count 0
+--------------------------------------------------
+PID : 5132
+Name : WmiPrvSE.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-52
+CPU % : 4.00
+Memory(RSS): 23.71 MB
+Total thread : 9
+Open Files Count 0
+--------------------------------------------------
+PID : 5324
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-52
+CPU % : 0.00
+Memory(RSS): 3.20 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 5488
+Name : aswEngSrv.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-52
+CPU % : 0.00
+Memory(RSS): 2.65 MB
+Total thread : 35
+Open Files Count 0
+--------------------------------------------------
+PID : 5700
+Name : Code.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_00-55-42
+CPU % : 0.00
+Memory(RSS): 7.50 MB
+Total thread : 29
+Open Files Count 9
+--------------------------------------------------
+PID : 5816
+Name : WindowsTerminal.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_16-04-43
+CPU % : 0.00
+Memory(RSS): 35.10 MB
+Total thread : 21
+Open Files Count 11
+--------------------------------------------------
+PID : 5824
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 15.93 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 5916
+Name : NVIDIA Share.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-43
+CPU % : 0.00
+Memory(RSS): 14.13 MB
+Total thread : 16
+Open Files Count 30
+--------------------------------------------------
+PID : 6124
+Name : msedgewebview2.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-35
+CPU % : 0.00
+Memory(RSS): 6.62 MB
+Total thread : 54
+Open Files Count 104
+--------------------------------------------------
+PID : 6136
+Name : isqlplussvc.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 0.11 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 6228
+Name : msedge.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-44-52
+CPU % : 0.00
+Memory(RSS): 7.50 MB
+Total thread : 19
+Open Files Count 19
+--------------------------------------------------
+PID : 6240
+Name : RtkAudUService64.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 0.04 MB
+Total thread : 9
+Open Files Count 0
+--------------------------------------------------
+PID : 6304
+Name : Video.UI.exe
+Username : EVILXSHALL\Acer
+Status : stopped
+Start time : 2026-02-09_00-24-47
+CPU % : 0.00
+Memory(RSS): 0.02 MB
+Total thread : 19
+Open Files Count 12
+--------------------------------------------------
+PID : 6352
+Name : msedge.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-44-52
+CPU % : 0.00
+Memory(RSS): 6.09 MB
+Total thread : 17
+Open Files Count 4
+--------------------------------------------------
+PID : 6396
+Name : msedge.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-45-00
+CPU % : 0.00
+Memory(RSS): 1.80 MB
+Total thread : 15
+Open Files Count 8
+--------------------------------------------------
+PID : 6444
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 2.98 MB
+Total thread : 9
+Open Files Count 0
+--------------------------------------------------
+PID : 6484
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 0.95 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 6496
+Name : afwServ.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 6.52 MB
+Total thread : 40
+Open Files Count 0
+--------------------------------------------------
+PID : 6632
+Name : conhost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_01-45-17
+CPU % : 0.00
+Memory(RSS): 0.27 MB
+Total thread : 5
+Open Files Count 1
+--------------------------------------------------
+PID : 6900
+Name : msedge.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-44-59
+CPU % : 0.00
+Memory(RSS): 3.63 MB
+Total thread : 26
+Open Files Count 33
+--------------------------------------------------
+PID : 6920
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.20
+Memory(RSS): 23.30 MB
+Total thread : 14
+Open Files Count 0
+--------------------------------------------------
+PID : 6928
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 0.53 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 6936
+Name : ACCSvc.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 0.02 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 6944
+Name : armsvc.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 0.04 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 6960
+Name : DtsApo4Service.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 0.03 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 6976
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 25.16 MB
+Total thread : 19
+Open Files Count 0
+--------------------------------------------------
+PID : 6996
+Name : GoogleInputService.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 2.16 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 7004
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 1.18 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 7012
+Name : KillerAnalyticsService.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 0.50 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 7056
+Name : FNPLicensingService64.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 6.91 MB
+Total thread : 13
+Open Files Count 0
+--------------------------------------------------
+PID : 7080
+Name : AdskLicensingService.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.20
+Memory(RSS): 9.08 MB
+Total thread : 18
+Open Files Count 0
+--------------------------------------------------
+PID : 7088
+Name : nvcontainer.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 6.93 MB
+Total thread : 37
+Open Files Count 0
+--------------------------------------------------
+PID : 7116
+Name : nmesrvc.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 0.02 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 7128
+Name : mysqld.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 0.12 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 7176
+Name : QASvc.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-43-33
+CPU % : 0.00
+Memory(RSS): 0.03 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 7200
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 1.07 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 7240
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 0.48 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 7256
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 1.18 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 7280
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 4.42 MB
+Total thread : 8
+Open Files Count 0
+--------------------------------------------------
+PID : 7324
+Name : SebWindowsServiceWCF.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 2.08 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 7332
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-53
+CPU % : 0.00
+Memory(RSS): 1.05 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 7364
+Name : msedgewebview2.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-34
+CPU % : 0.20
+Memory(RSS): 3.09 MB
+Total thread : 10
+Open Files Count 15
+--------------------------------------------------
+PID : 7460
+Name : NVIDIA Share.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-42
+CPU % : 0.00
+Memory(RSS): 4.84 MB
+Total thread : 15
+Open Files Count 10
+--------------------------------------------------
+PID : 7524
+Name : KillerNetworkService.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-54
+CPU % : 0.00
+Memory(RSS): 4.12 MB
+Total thread : 12
+Open Files Count 0
+--------------------------------------------------
+PID : 7836
+Name : BlueStacksServices.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-49
+CPU % : 0.00
+Memory(RSS): 6.03 MB
+Total thread : 27
+Open Files Count 4
+--------------------------------------------------
+PID : 7908
+Name : conhost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-54
+CPU % : 0.00
+Memory(RSS): 0.38 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 7988
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-46-13
+CPU % : 0.00
+Memory(RSS): 3.20 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 8140
+Name : ePowerButton_NB.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-57-29
+CPU % : 0.00
+Memory(RSS): 3.30 MB
+Total thread : 14
+Open Files Count 6
+--------------------------------------------------
+PID : 8224
+Name : BingSvc.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-49
+CPU % : 0.20
+Memory(RSS): 17.91 MB
+Total thread : 12
+Open Files Count 13
+--------------------------------------------------
+PID : 8388
+Name : OneDrive.Sync.Service.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_19-40-34
+CPU % : 0.00
+Memory(RSS): 12.14 MB
+Total thread : 15
+Open Files Count 20
+--------------------------------------------------
+PID : 8516
+Name : java.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-54
+CPU % : 0.20
+Memory(RSS): 3.84 MB
+Total thread : 10
+Open Files Count 0
+--------------------------------------------------
+PID : 8560
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-54
+CPU % : 0.00
+Memory(RSS): 0.99 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 8792
+Name : conhost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-54
+CPU % : 0.20
+Memory(RSS): 0.39 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 8864
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-59
+CPU % : 0.00
+Memory(RSS): 3.36 MB
+Total thread : 11
+Open Files Count 0
+--------------------------------------------------
+PID : 8920
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-09_00-02-28
+CPU % : 0.00
+Memory(RSS): 2.54 MB
+Total thread : 10
+Open Files Count 8
+--------------------------------------------------
+PID : 8984
+Name : mysqld.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-54
+CPU % : 0.20
+Memory(RSS): 1.70 MB
+Total thread : 39
+Open Files Count 0
+--------------------------------------------------
+PID : 9028
+Name : conhost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-54
+CPU % : 0.00
+Memory(RSS): 0.37 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 9112
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-57-24
+CPU % : 0.00
+Memory(RSS): 0.75 MB
+Total thread : 1
+Open Files Count 0
+--------------------------------------------------
+PID : 9300
+Name : cmd.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_01-57-06
+CPU % : 0.00
+Memory(RSS): 2.05 MB
+Total thread : 1
+Open Files Count 1
+--------------------------------------------------
+PID : 9400
+Name : AggregatorHost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-54
+CPU % : 0.00
+Memory(RSS): 3.85 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 9644
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-10_00-13-03
+CPU % : 0.00
+Memory(RSS): 261.73 MB
+Total thread : 25
+Open Files Count 66
+--------------------------------------------------
+PID : 9716
+Name : SecurityHealthSystray.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-43
+CPU % : 0.00
+Memory(RSS): 0.41 MB
+Total thread : 1
+Open Files Count 0
+--------------------------------------------------
+PID : 9764
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-43-02
+CPU % : 0.00
+Memory(RSS): 6.19 MB
+Total thread : 8
+Open Files Count 0
+--------------------------------------------------
+PID : 10064
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-20
+CPU % : 0.00
+Memory(RSS): 3.47 MB
+Total thread : 11
+Open Files Count 34
+--------------------------------------------------
+PID : 10180
+Name : conhost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_19-59-42
+CPU % : 0.00
+Memory(RSS): 0.03 MB
+Total thread : 2
+Open Files Count 1
+--------------------------------------------------
+PID : 10208
+Name : RuntimeBroker.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_04-48-48
+CPU % : 0.00
+Memory(RSS): 2.64 MB
+Total thread : 3
+Open Files Count 2
+--------------------------------------------------
+PID : 10412
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-59-37
+CPU % : 0.00
+Memory(RSS): 6.45 MB
+Total thread : 21
+Open Files Count 22
+--------------------------------------------------
+PID : 10452
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-56
+CPU % : 0.00
+Memory(RSS): 0.94 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 10464
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-56
+CPU % : 0.00
+Memory(RSS): 0.76 MB
+Total thread : 1
+Open Files Count 0
+--------------------------------------------------
+PID : 10596
+Name : conhost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_01-57-06
+CPU % : 0.00
+Memory(RSS): 0.20 MB
+Total thread : 2
+Open Files Count 1
+--------------------------------------------------
+PID : 10632
+Name : Copilot.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-09_01-55-42
+CPU % : 1.20
+Memory(RSS): 34.70 MB
+Total thread : 36
+Open Files Count 185
+--------------------------------------------------
+PID : 10652
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-57
+CPU % : 0.00
+Memory(RSS): 0.91 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 10684
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-46-14
+CPU % : 0.00
+Memory(RSS): 16.77 MB
+Total thread : 24
+Open Files Count 0
+--------------------------------------------------
+PID : 11016
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-59
+CPU % : 0.00
+Memory(RSS): 1.61 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 11136
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-43-04
+CPU % : 0.00
+Memory(RSS): 5.94 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 11160
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-42-57
+CPU % : 0.00
+Memory(RSS): 1.13 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 11348
+Name : ShellHost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-48-29
+CPU % : 0.00
+Memory(RSS): 4.85 MB
+Total thread : 10
+Open Files Count 5
+--------------------------------------------------
+PID : 11484
+Name : BlueStacksServices.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-49
+CPU % : 0.00
+Memory(RSS): 4.40 MB
+Total thread : 9
+Open Files Count 13
+--------------------------------------------------
+PID : 11604
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-43-03
+CPU % : 0.00
+Memory(RSS): 15.89 MB
+Total thread : 8
+Open Files Count 0
+--------------------------------------------------
+PID : 11628
+Name : Code.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_19-59-43
+CPU % : 29.50
+Memory(RSS): 494.89 MB
+Total thread : 17
+Open Files Count 20
+--------------------------------------------------
+PID : 11652
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-57-24
+CPU % : 0.00
+Memory(RSS): 1.41 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 11656
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-14_02-34-48
+CPU % : 0.00
+Memory(RSS): 0.80 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 11672
+Name : explorer.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-29
+CPU % : 36.00
+Memory(RSS): 305.61 MB
+Total thread : 486
+Open Files Count 81
+--------------------------------------------------
+PID : 11876
+Name : powershell.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-41-17
+CPU % : 0.00
+Memory(RSS): 0.97 MB
+Total thread : 9
+Open Files Count 8
+--------------------------------------------------
+PID : 12124
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-41-16
+CPU % : 0.00
+Memory(RSS): 7.14 MB
+Total thread : 23
+Open Files Count 34
+--------------------------------------------------
+PID : 12196
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-43-03
+CPU % : 0.00
+Memory(RSS): 3.17 MB
+Total thread : 11
+Open Files Count 0
+--------------------------------------------------
+PID : 12652
+Name : MpDefenderCoreService.exe
+Username : None
+Status : running
+Start time : 2026-02-12_00-41-15
+CPU % : 0.00
+Memory(RSS): 10.74 MB
+Total thread : 9
+Open Files Count 0
+--------------------------------------------------
+PID : 12720
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-46-12
+CPU % : 0.00
+Memory(RSS): 2.30 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 12784
+Name : ShellExperienceHost.exe
+Username : EVILXSHALL\Acer
+Status : stopped
+Start time : 2026-02-08_23-59-49
+CPU % : 0.00
+Memory(RSS): 0.03 MB
+Total thread : 23
+Open Files Count 9
+--------------------------------------------------
+PID : 12924
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-09_00-02-28
+CPU % : 0.00
+Memory(RSS): 6.27 MB
+Total thread : 14
+Open Files Count 13
+--------------------------------------------------
+PID : 13044
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-43-05
+CPU % : 0.00
+Memory(RSS): 9.77 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 13392
+Name : Dropbox.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_04-57-07
+CPU % : 0.00
+Memory(RSS): 0.33 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 13672
+Name : ApplicationFrameHost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-09_00-02-09
+CPU % : 0.00
+Memory(RSS): 13.52 MB
+Total thread : 7
+Open Files Count 11
+--------------------------------------------------
+PID : 13724
+Name : msedgewebview2.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-35
+CPU % : 0.00
+Memory(RSS): 0.45 MB
+Total thread : 21
+Open Files Count 19
+--------------------------------------------------
+PID : 14008
+Name : powershell.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_19-59-42
+CPU % : 0.00
+Memory(RSS): 1.04 MB
+Total thread : 9
+Open Files Count 8
+--------------------------------------------------
+PID : 14012
+Name : CrossDeviceResume.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-29
+CPU % : 0.00
+Memory(RSS): 4.98 MB
+Total thread : 9
+Open Files Count 10
+--------------------------------------------------
+PID : 14056
+Name : MidiSrv.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-43-10
+CPU % : 0.00
+Memory(RSS): 0.04 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 14132
+Name : NortonUI.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-46
+CPU % : 0.00
+Memory(RSS): 25.75 MB
+Total thread : 53
+Open Files Count 0
+--------------------------------------------------
+PID : 14304
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-43-10
+CPU % : 0.00
+Memory(RSS): 2.02 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 14316
+Name : nvsphelper64.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-41
+CPU % : 1.10
+Memory(RSS): 0.46 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 14588
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-20
+CPU % : 0.00
+Memory(RSS): 28.02 MB
+Total thread : 41
+Open Files Count 5
+--------------------------------------------------
+PID : 14608
+Name : SearchHost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-31
+CPU % : 0.00
+Memory(RSS): 18.86 MB
+Total thread : 17
+Open Files Count 30
+--------------------------------------------------
+PID : 14792
+Name : AppMonitorPlugIn.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-10_00-11-55
+CPU % : 0.00
+Memory(RSS): 4.59 MB
+Total thread : 9
+Open Files Count 5
+--------------------------------------------------
+PID : 15104
+Name : svchost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-28
+CPU % : 0.00
+Memory(RSS): 11.99 MB
+Total thread : 5
+Open Files Count 8
+--------------------------------------------------
+PID : 15248
+Name : Dropbox.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_04-57-19
+CPU % : 0.00
+Memory(RSS): 5.57 MB
+Total thread : 9
+Open Files Count 19
+--------------------------------------------------
+PID : 15540
+Name : Dropbox.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_04-57-19
+CPU % : 0.10
+Memory(RSS): 6.60 MB
+Total thread : 28
+Open Files Count 4
+--------------------------------------------------
+PID : 15648
+Name : dllhost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_00-56-45
+CPU % : 0.00
+Memory(RSS): 0.32 MB
+Total thread : 2
+Open Files Count 1
+--------------------------------------------------
+PID : 15660
+Name : Widgets.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-32
+CPU % : 0.10
+Memory(RSS): 39.40 MB
+Total thread : 17
+Open Files Count 18
+--------------------------------------------------
+PID : 15736
+Name : dwm.exe
+Username : None
+Status : running
+Start time : 2026-02-08_17-43-47
+CPU % : 1.70
+Memory(RSS): 42.77 MB
+Total thread : 19
+Open Files Count 0
+--------------------------------------------------
+PID : 15748
+Name : RuntimeBroker.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-09_01-55-46
+CPU % : 0.00
+Memory(RSS): 1.57 MB
+Total thread : 3
+Open Files Count 2
+--------------------------------------------------
+PID : 15756
+Name : conhost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_19-59-42
+CPU % : 0.00
+Memory(RSS): 0.26 MB
+Total thread : 5
+Open Files Count 1
+--------------------------------------------------
+PID : 15784
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_00-40-57
+CPU % : 0.00
+Memory(RSS): 17.60 MB
+Total thread : 27
+Open Files Count 67
+--------------------------------------------------
+PID : 15880
+Name : powershell.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-58-51
+CPU % : 0.00
+Memory(RSS): 0.87 MB
+Total thread : 9
+Open Files Count 7
+--------------------------------------------------
+PID : 16024
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-04_02-12-22
+CPU % : 0.00
+Memory(RSS): 0.98 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 16088
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-12_06-06-24
+CPU % : 0.00
+Memory(RSS): 3.27 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 16160
+Name : RuntimeBroker.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-33
+CPU % : 0.00
+Memory(RSS): 1.57 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 16204
+Name : UBTService.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-53-28
+CPU % : 0.00
+Memory(RSS): 7.28 MB
+Total thread : 12
+Open Files Count 0
+--------------------------------------------------
+PID : 16376
+Name : unsecapp.exe
+Username : None
+Status : running
+Start time : 2026-02-08_23-54-36
+CPU % : 0.00
+Memory(RSS): 2.56 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 16388
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-46-13
+CPU % : 0.00
+Memory(RSS): 7.47 MB
+Total thread : 11
+Open Files Count 0
+--------------------------------------------------
+PID : 16500
+Name : winlogon.exe
+Username : None
+Status : running
+Start time : 2026-02-08_17-43-47
+CPU % : 0.00
+Memory(RSS): 0.49 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 16580
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_17-57-43
+CPU % : 0.00
+Memory(RSS): 45.69 MB
+Total thread : 24
+Open Files Count 59
+--------------------------------------------------
+PID : 16804
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-46-14
+CPU % : 0.00
+Memory(RSS): 0.54 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 16864
+Name : CamUsage.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-53-29
+CPU % : 0.00
+Memory(RSS): 3.93 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 17044
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-02_23-32-04
+CPU % : 0.00
+Memory(RSS): 1.46 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 17272
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-01_19-43-37
+CPU % : 0.00
+Memory(RSS): 11.59 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 17296
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-23
+CPU % : 0.00
+Memory(RSS): 2.22 MB
+Total thread : 23
+Open Files Count 34
+--------------------------------------------------
+PID : 17756
+Name : RuntimeBroker.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-32
+CPU % : 0.00
+Memory(RSS): 11.81 MB
+Total thread : 16
+Open Files Count 14
+--------------------------------------------------
+PID : 17844
+Name : NortonUI.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-59-06
+CPU % : 0.00
+Memory(RSS): 7.41 MB
+Total thread : 18
+Open Files Count 0
+--------------------------------------------------
+PID : 17940
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-19
+CPU % : 0.80
+Memory(RSS): 124.25 MB
+Total thread : 92
+Open Files Count 0
+--------------------------------------------------
+PID : 18448
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-41-11
+CPU % : 0.00
+Memory(RSS): 3.30 MB
+Total thread : 23
+Open Files Count 34
+--------------------------------------------------
+PID : 18616
+Name : Code.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_00-55-34
+CPU % : 0.00
+Memory(RSS): 1.59 MB
+Total thread : 7
+Open Files Count 2
+--------------------------------------------------
+PID : 19216
+Name : taskhostw.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-28
+CPU % : 0.10
+Memory(RSS): 5.75 MB
+Total thread : 9
+Open Files Count 8
+--------------------------------------------------
+PID : 19584
+Name : Dropbox.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_04-57-05
+CPU % : 0.80
+Memory(RSS): 151.14 MB
+Total thread : 159
+Open Files Count 94
+--------------------------------------------------
+PID : 19600
+Name : CodeSetup-stable-591199df409fbf59b4b52d5ad4ee0470152a9b31.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_00-56-20
+CPU % : 0.00
+Memory(RSS): 0.53 MB
+Total thread : 1
+Open Files Count 18
+--------------------------------------------------
+PID : 19696
+Name : svchost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-32
+CPU % : 0.00
+Memory(RSS): 2.46 MB
+Total thread : 2
+Open Files Count 7
+--------------------------------------------------
+PID : 19800
+Name : GoogleInputHandler.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-27
+CPU % : 0.60
+Memory(RSS): 0.90 MB
+Total thread : 17
+Open Files Count 9
+--------------------------------------------------
+PID : 19804
+Name : nvcontainer.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-28
+CPU % : 0.00
+Memory(RSS): 7.61 MB
+Total thread : 31
+Open Files Count 12
+--------------------------------------------------
+PID : 20276
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_03-08-46
+CPU % : 0.00
+Memory(RSS): 484.32 MB
+Total thread : 27
+Open Files Count 68
+--------------------------------------------------
+PID : 20836
+Name : OfficeClickToRun.exe
+Username : None
+Status : running
+Start time : 2026-02-10_03-06-57
+CPU % : 0.00
+Memory(RSS): 10.74 MB
+Total thread : 19
+Open Files Count 0
+--------------------------------------------------
+PID : 20856
+Name : Dropbox.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_04-57-20
+CPU % : 0.20
+Memory(RSS): 19.42 MB
+Total thread : 17
+Open Files Count 30
+--------------------------------------------------
+PID : 20876
+Name : RtkAudUService64.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-44
+CPU % : 0.00
+Memory(RSS): 0.30 MB
+Total thread : 7
+Open Files Count 2
+--------------------------------------------------
+PID : 20904
+Name : QAAdminAgent.exe
+Username : None
+Status : running
+Start time : 2026-02-08_23-55-00
+CPU % : 0.00
+Memory(RSS): 1.08 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 20912
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-19
+CPU % : 0.00
+Memory(RSS): 1.71 MB
+Total thread : 7
+Open Files Count 1
+--------------------------------------------------
+PID : 21232
+Name : Notepad.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_01-37-26
+CPU % : 0.00
+Memory(RSS): 11.67 MB
+Total thread : 25
+Open Files Count 49
+--------------------------------------------------
+PID : 21288
+Name : CrossDeviceService.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-30
+CPU % : 0.00
+Memory(RSS): 5.03 MB
+Total thread : 12
+Open Files Count 120
+--------------------------------------------------
+PID : 21424
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-07_01-30-15
+CPU % : 0.00
+Memory(RSS): 0.52 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 21672
+Name : msedgewebview2.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-35
+CPU % : 0.00
+Memory(RSS): 1.08 MB
+Total thread : 8
+Open Files Count 1
+--------------------------------------------------
+PID : 21744
+Name : NisSrv.exe
+Username : None
+Status : running
+Start time : 2026-02-12_00-41-26
+CPU % : 0.00
+Memory(RSS): 4.86 MB
+Total thread : 10
+Open Files Count 0
+--------------------------------------------------
+PID : 21776
+Name : msedgewebview2.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-33
+CPU % : 0.20
+Memory(RSS): 24.21 MB
+Total thread : 50
+Open Files Count 100
+--------------------------------------------------
+PID : 21872
+Name : Code.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_19-59-39
+CPU % : 0.10
+Memory(RSS): 11.79 MB
+Total thread : 27
+Open Files Count 8
+--------------------------------------------------
+PID : 21904
+Name : PSAdminAgent.exe
+Username : None
+Status : running
+Start time : 2026-02-08_23-54-36
+CPU % : 0.00
+Memory(RSS): 0.28 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 21920
+Name : msedgewebview2.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-35
+CPU % : 0.00
+Memory(RSS): 4.22 MB
+Total thread : 33
+Open Files Count 4
+--------------------------------------------------
+PID : 22160
+Name : CredentialEnrollmentManager.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_05-02-05
+CPU % : 0.00
+Memory(RSS): 4.17 MB
+Total thread : 5
+Open Files Count 3
+--------------------------------------------------
+PID : 22520
+Name : cmd.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-35-26
+CPU % : 0.00
+Memory(RSS): 0.03 MB
+Total thread : 1
+Open Files Count 1
+--------------------------------------------------
+PID : 22664
+Name : dllhost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-09_00-37-55
+CPU % : 0.00
+Memory(RSS): 2.00 MB
+Total thread : 4
+Open Files Count 1
+--------------------------------------------------
+PID : 22748
+Name : RtkAudUService64.exe
+Username : None
+Status : running
+Start time : 2026-02-08_23-54-30
+CPU % : 0.00
+Memory(RSS): 0.18 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 22872
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-02_17-35-52
+CPU % : 0.20
+Memory(RSS): 9.96 MB
+Total thread : 11
+Open Files Count 0
+--------------------------------------------------
+PID : 22884
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-09_00-16-32
+CPU % : 0.00
+Memory(RSS): 17.64 MB
+Total thread : 24
+Open Files Count 68
+--------------------------------------------------
+PID : 22912
+Name : WmiApSrv.exe
+Username : None
+Status : running
+Start time : 2026-02-12_19-12-20
+CPU % : 0.20
+Memory(RSS): 1.37 MB
+Total thread : 3
+Open Files Count 0
+--------------------------------------------------
+PID : 22920
+Name : msedgewebview2.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-34
+CPU % : 0.20
+Memory(RSS): 8.37 MB
+Total thread : 33
+Open Files Count 5
+--------------------------------------------------
+PID : 22968
+Name : NortonUI.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-59-06
+CPU % : 0.00
+Memory(RSS): 2.45 MB
+Total thread : 17
+Open Files Count 0
+--------------------------------------------------
+PID : 23056
+Name : svchost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-28
+CPU % : 0.00
+Memory(RSS): 1.09 MB
+Total thread : 3
+Open Files Count 1
+--------------------------------------------------
+PID : 23308
+Name : DbxSvc.exe
+Username : None
+Status : running
+Start time : 2026-02-12_04-57-03
+CPU % : 0.00
+Memory(RSS): 0.03 MB
+Total thread : 26
+Open Files Count 0
+--------------------------------------------------
+PID : 23388
+Name : svchost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-28
+CPU % : 0.00
+Memory(RSS): 3.84 MB
+Total thread : 8
+Open Files Count 11
+--------------------------------------------------
+PID : 23508
+Name : RuntimeBroker.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_20-38-22
+CPU % : 0.00
+Memory(RSS): 5.19 MB
+Total thread : 11
+Open Files Count 4
+--------------------------------------------------
+PID : 23604
+Name : Code.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_00-55-34
+CPU % : 0.70
+Memory(RSS): 341.82 MB
+Total thread : 24
+Open Files Count 55
+--------------------------------------------------
+PID : 24032
+Name : SearchIndexer.exe
+Username : None
+Status : running
+Start time : 2026-02-12_05-16-01
+CPU % : 1.40
+Memory(RSS): 22.23 MB
+Total thread : 24
+Open Files Count 0
+--------------------------------------------------
+PID : 24064
+Name : OpenConsole.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_01-57-06
+CPU % : 3.20
+Memory(RSS): 3.46 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 24092
+Name : AppActions.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-09_00-04-30
+CPU % : 0.00
+Memory(RSS): 5.13 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 24256
+Name : msedge.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-44-52
+CPU % : 0.00
+Memory(RSS): 2.11 MB
+Total thread : 11
+Open Files Count 20
+--------------------------------------------------
+PID : 24296
+Name : msedgewebview2.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-34
+CPU % : 0.00
+Memory(RSS): 11.32 MB
+Total thread : 26
+Open Files Count 35
+--------------------------------------------------
+PID : 24440
+Name : HostAppServiceUpdater.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-29
+CPU % : 0.00
+Memory(RSS): 0.02 MB
+Total thread : 3
+Open Files Count 4
+--------------------------------------------------
+PID : 24720
+Name : msedge.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-44-50
+CPU % : 0.00
+Memory(RSS): 0.89 MB
+Total thread : 8
+Open Files Count 1
+--------------------------------------------------
+PID : 24808
+Name : RadeonSoftware.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-52
+CPU % : 0.10
+Memory(RSS): 11.96 MB
+Total thread : 42
+Open Files Count 30
+--------------------------------------------------
+PID : 24816
+Name : svchost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-58-24
+CPU % : 0.00
+Memory(RSS): 0.89 MB
+Total thread : 3
+Open Files Count 2
+--------------------------------------------------
+PID : 24848
+Name : winampa.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-54
+CPU % : 0.00
+Memory(RSS): 0.52 MB
+Total thread : 1
+Open Files Count 0
+--------------------------------------------------
+PID : 24936
+Name : fontdrvhost.exe
+Username : None
+Status : running
+Start time : 2026-02-08_17-43-47
+CPU % : 0.00
+Memory(RSS): 0.01 MB
+Total thread : 5
+Open Files Count 0
+--------------------------------------------------
+PID : 24956
+Name : msedgewebview2.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-33
+CPU % : 0.00
+Memory(RSS): 1.04 MB
+Total thread : 7
+Open Files Count 1
+--------------------------------------------------
+PID : 24968
+Name : WidgetService.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-34
+CPU % : 0.00
+Memory(RSS): 2.68 MB
+Total thread : 6
+Open Files Count 10
+--------------------------------------------------
+PID : 24984
+Name : NVIDIA Share.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-41
+CPU % : 0.90
+Memory(RSS): 10.43 MB
+Total thread : 32
+Open Files Count 52
+--------------------------------------------------
+PID : 25140
+Name : Dropbox.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_04-57-26
+CPU % : 1.70
+Memory(RSS): 50.61 MB
+Total thread : 18
+Open Files Count 32
+--------------------------------------------------
+PID : 25464
+Name : svchost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-31
+CPU % : 0.00
+Memory(RSS): 14.05 MB
+Total thread : 10
+Open Files Count 9
+--------------------------------------------------
+PID : 25612
+Name : RuntimeBroker.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-59-49
+CPU % : 0.00
+Memory(RSS): 1.97 MB
+Total thread : 3
+Open Files Count 2
+--------------------------------------------------
+PID : 25840
+Name : Dropbox.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_04-57-07
+CPU % : 0.00
+Memory(RSS): 0.13 MB
+Total thread : 2
+Open Files Count 3
+--------------------------------------------------
+PID : 26040
+Name : svchost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-58-24
+CPU % : 0.00
+Memory(RSS): 2.66 MB
+Total thread : 3
+Open Files Count 2
+--------------------------------------------------
+PID : 26240
+Name : Code.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_00-55-34
+CPU % : 0.90
+Memory(RSS): 55.09 MB
+Total thread : 66
+Open Files Count 90
+--------------------------------------------------
+PID : 26380
+Name : Dropbox.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_04-57-23
+CPU % : 0.00
+Memory(RSS): 1.42 MB
+Total thread : 15
+Open Files Count 9
+--------------------------------------------------
+PID : 26568
+Name : Code.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_00-55-34
+CPU % : 0.10
+Memory(RSS): 12.49 MB
+Total thread : 18
+Open Files Count 16
+--------------------------------------------------
+PID : 26644
+Name : QAAgent.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-59
+CPU % : 0.00
+Memory(RSS): 0.39 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 26672
+Name : msedgewebview2.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-34
+CPU % : 0.10
+Memory(RSS): 8.62 MB
+Total thread : 19
+Open Files Count 19
+--------------------------------------------------
+PID : 26720
+Name : CodeSetup-stable-591199df409fbf59b4b52d5ad4ee0470152a9b31.tmp
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_00-56-21
+CPU % : 0.00
+Memory(RSS): 0.57 MB
+Total thread : 1
+Open Files Count 8
+--------------------------------------------------
+PID : 26772
+Name : ctfmon.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-37
+CPU % : 0.00
+Memory(RSS): 13.17 MB
+Total thread : 12
+Open Files Count 0
+--------------------------------------------------
+PID : 26808
+Name : Code.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_19-59-39
+CPU % : 0.20
+Memory(RSS): 57.41 MB
+Total thread : 24
+Open Files Count 25
+--------------------------------------------------
+PID : 26812
+Name : ONENOTEM.EXE
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_05-15-27
+CPU % : 0.00
+Memory(RSS): 0.29 MB
+Total thread : 2
+Open Files Count 2
+--------------------------------------------------
+PID : 26852
+Name : AMDRSServ.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-53
+CPU % : 0.00
+Memory(RSS): 0.85 MB
+Total thread : 11
+Open Files Count 0
+--------------------------------------------------
+PID : 27072
+Name : csrss.exe
+Username : None
+Status : running
+Start time : 2026-02-08_17-43-47
+CPU % : 2.20
+Memory(RSS): 1.23 MB
+Total thread : 16
+Open Files Count 0
+--------------------------------------------------
+PID : 27088
+Name : PhoneExperienceHost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-11_19-09-05
+CPU % : 0.10
+Memory(RSS): 10.47 MB
+Total thread : 19
+Open Files Count 171
+--------------------------------------------------
+PID : 27120
+Name : sihost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-28
+CPU % : 0.00
+Memory(RSS): 17.32 MB
+Total thread : 11
+Open Files Count 2
+--------------------------------------------------
+PID : 27124
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-58-21
+CPU % : 0.00
+Memory(RSS): 2.13 MB
+Total thread : 17
+Open Files Count 34
+--------------------------------------------------
+PID : 27284
+Name : msedgewebview2.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-56-35
+CPU % : 0.00
+Memory(RSS): 0.49 MB
+Total thread : 12
+Open Files Count 17
+--------------------------------------------------
+PID : 27516
+Name : conhost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-35-26
+CPU % : 0.00
+Memory(RSS): 0.03 MB
+Total thread : 2
+Open Files Count 1
+--------------------------------------------------
+PID : 27792
+Name : BlueStacksServices.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-49
+CPU % : 0.00
+Memory(RSS): 1.47 MB
+Total thread : 15
+Open Files Count 8
+--------------------------------------------------
+PID : 28124
+Name : StartMenuExperienceHost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-08_23-54-31
+CPU % : 0.00
+Memory(RSS): 15.23 MB
+Total thread : 17
+Open Files Count 23
+--------------------------------------------------
+PID : 28268
+Name : atieclxx.exe
+Username : None
+Status : running
+Start time : 2026-02-08_17-43-51
+CPU % : 0.00
+Memory(RSS): 0.76 MB
+Total thread : 7
+Open Files Count 0
+--------------------------------------------------
+PID : 28856
+Name : OneDrive.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_18-38-02
+CPU % : 1.10
+Memory(RSS): 98.53 MB
+Total thread : 43
+Open Files Count 53
+--------------------------------------------------
+PID : 28976
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-13_15-27-18
+CPU % : 0.00
+Memory(RSS): 0.77 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 29132
+Name : RtkUWP.exe
+Username : EVILXSHALL\Acer
+Status : stopped
+Start time : 2026-02-10_02-03-35
+CPU % : 0.00
+Memory(RSS): 0.03 MB
+Total thread : 16
+Open Files Count 5
+--------------------------------------------------
+PID : 29432
+Name : RuntimeBroker.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-10_02-03-35
+CPU % : 0.00
+Memory(RSS): 0.92 MB
+Total thread : 2
+Open Files Count 2
+--------------------------------------------------
+PID : 29996
+Name : AppVShNotify.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-10_03-07-16
+CPU % : 0.00
+Memory(RSS): 0.02 MB
+Total thread : 2
+Open Files Count 0
+--------------------------------------------------
+PID : 30024
+Name : Code.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_19-59-41
+CPU % : 0.00
+Memory(RSS): 43.77 MB
+Total thread : 12
+Open Files Count 5
+--------------------------------------------------
+PID : 30208
+Name : SearchProtocolHost.exe
+Username : None
+Status : running
+Start time : 2026-02-14_06-07-34
+CPU % : 0.10
+Memory(RSS): 13.73 MB
+Total thread : 9
+Open Files Count 0
+--------------------------------------------------
+PID : 30536
+Name : Code.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_00-55-34
+CPU % : 1.20
+Memory(RSS): 64.38 MB
+Total thread : 30
+Open Files Count 5
+--------------------------------------------------
+PID : 30920
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-12_19-04-15
+CPU % : 0.00
+Memory(RSS): 3.53 MB
+Total thread : 16
+Open Files Count 0
+--------------------------------------------------
+PID : 31012
+Name : backgroundTaskHost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_04-48-48
+CPU % : 0.00
+Memory(RSS): 5.60 MB
+Total thread : 8
+Open Files Count 5
+--------------------------------------------------
+PID : 31428
+Name : Dropbox.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_04-57-25
+CPU % : 0.00
+Memory(RSS): 2.91 MB
+Total thread : 16
+Open Files Count 9
+--------------------------------------------------
+PID : 31532
+Name : python.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_19-59-42
+CPU % : 0.00
+Memory(RSS): 7.73 MB
+Total thread : 3
+Open Files Count 15
+--------------------------------------------------
+PID : 31612
+Name : MsMpEng.exe
+Username : None
+Status : running
+Start time : 2026-02-12_00-41-15
+CPU % : 2.80
+Memory(RSS): 164.46 MB
+Total thread : 54
+Open Files Count 0
+--------------------------------------------------
+PID : 31692
+Name : LockApp.exe
+Username : EVILXSHALL\Acer
+Status : stopped
+Start time : 2026-02-13_20-38-21
+CPU % : 0.00
+Memory(RSS): 0.03 MB
+Total thread : 17
+Open Files Count 8
+--------------------------------------------------
+PID : 31852
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_00-09-04
+CPU % : 0.00
+Memory(RSS): 83.10 MB
+Total thread : 29
+Open Files Count 41
+--------------------------------------------------
+PID : 32064
+Name : python.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_06-10-45
+CPU % : 78.70
+Memory(RSS): 27.45 MB
+Total thread : 3
+Open Files Count 2
+--------------------------------------------------
+PID : 32248
+Name : svchost.exe
+Username : None
+Status : running
+Start time : 2026-02-14_06-08-51
+CPU % : 0.00
+Memory(RSS): 14.21 MB
+Total thread : 6
+Open Files Count 0
+--------------------------------------------------
+PID : 32536
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-12_18-53-37
+CPU % : 0.00
+Memory(RSS): 3.23 MB
+Total thread : 24
+Open Files Count 39
+--------------------------------------------------
+PID : 32844
+Name : MoNotificationUx.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_06-07-06
+CPU % : 0.00
+Memory(RSS): 13.26 MB
+Total thread : 5
+Open Files Count 1
+--------------------------------------------------
+PID : 32916
+Name : conhost.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_19-59-41
+CPU % : 0.00
+Memory(RSS): 0.18 MB
+Total thread : 2
+Open Files Count 1
+--------------------------------------------------
+PID : 33304
+Name : msedge.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-44-50
+CPU % : 0.40
+Memory(RSS): 26.77 MB
+Total thread : 57
+Open Files Count 132
+--------------------------------------------------
+PID : 33752
+Name : pet.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-13_19-59-41
+CPU % : 0.00
+Memory(RSS): 1.93 MB
+Total thread : 1
+Open Files Count 3
+--------------------------------------------------
+PID : 33928
+Name : powershell.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_01-45-17
+CPU % : 0.10
+Memory(RSS): 0.87 MB
+Total thread : 9
+Open Files Count 8
+--------------------------------------------------
+PID : 34016
+Name : OpenConsole.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-41-17
+CPU % : 0.00
+Memory(RSS): 0.25 MB
+Total thread : 4
+Open Files Count 0
+--------------------------------------------------
+PID : 34392
+Name : chrome.exe
+Username : EVILXSHALL\Acer
+Status : running
+Start time : 2026-02-14_00-41-11
+CPU % : 0.00
+Memory(RSS): 3.30 MB
+Total thread : 22
+Open Files Count 22
+--------------------------------------------------
+
+----------------------------------------------------------------------
+---------------------- Top 10 Memory Consuming Processes ----------------------
+
+1. chrome.exe      | PID: 20276 | RSS: 484 MB | Memory %: 6.43
+2. Code.exe        | PID: 11628 | RSS: 440 MB | Memory %: 5.84
+3. Code.exe        | PID: 23604 | RSS: 342 MB | Memory %: 4.54
+4. explorer.exe    | PID: 11672 | RSS: 305 MB | Memory %: 4.05
+5. chrome.exe      | PID: 9644  | RSS: 259 MB | Memory %: 3.44
+6. MsMpEng.exe     | PID: 31612 | RSS: 164 MB | Memory %: 2.18
+7. Dropbox.exe     | PID: 19584 | RSS: 152 MB | Memory %: 2.02
+8. chrome.exe      | PID: 17940 | RSS: 125 MB | Memory %: 1.66
+9. OneDrive.exe    | PID: 28856 | RSS: 99 MB | Memory %: 1.31
+10. chrome.exe      | PID: 31852 | RSS: 83 MB | Memory %: 1.10
+----------------------------------------------------------------------
